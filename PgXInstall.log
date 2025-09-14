@@ -1,0 +1,12 @@
+2023-11-05 12:48:49 alert  SetupcheckPassword[38F4]: Checking for password protection
+2023-11-05 12:51:59 alert  SetupCloseProcs[38F4]: Checking for running apps
+2023-11-05 12:51:59 alert  SetupRemove[38F4]: Started
+2023-11-05 12:51:59 alert  SetupRemove[38F4]: Processing GUI process
+2023-11-05 12:51:59 alert  SetupRemove[38F4]: Processing installation directory
+2023-11-05 12:51:59 alert  SetupRemove[38F4]: Done
+2023-11-05 12:52:12 alert  InstallFunc[38F4]: Installation started
+2023-11-05 12:52:12 alert  InstallFunc[38F4]: Stage 1
+2023-11-05 12:52:12 alert  InstallFunc[38F4]: Decryption error 1
+2023-11-05 12:52:12 alert  InstallFunc[38F4]: Decryption error 2
+2023-11-05 12:52:12 alert  InstallFunc[38F4]: Decryption error 3
+2023-11-05 12:52:12 alert  InstallFunc[38F4]: Decryption error 4
